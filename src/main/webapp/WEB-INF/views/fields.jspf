@@ -1,0 +1,6 @@
+<%@ page pageEncoding="UTF-8" %>
+<%-- name은 Servlet의 getParameter 키다. c:out은 입력값을 HTML이 아닌 글자로 출력한다. --%>
+<c:if test="${not empty error}"><p role="alert"><c:out value="${error}"/></p></c:if>
+<p><label>제목 <input name="title" required maxlength="200" value="<c:out value='${board.title}'/>"></label></p>
+<p><label>작성자 <input name="writer" required maxlength="50" value="<c:out value='${board.writer}'/>"></label></p>
+<p><label>내용<br><textarea name="content" required maxlength="10000" rows="7" cols="45"><c:out value="${board.content}"/></textarea></label></p>
